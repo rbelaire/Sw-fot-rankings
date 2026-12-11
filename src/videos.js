@@ -91,4 +91,5 @@ window.WEEK_VIDEOS = {
   9: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/Week%209.mov",
   10: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/2A2E8BEF-8B88-4D10-909D-07261CDD0270.mov",
   11: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/D1049748-D60C-4A01-8B67-9455D471AF2F.mov",
+  13: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/DC0AA914-7CF0-47E6-A7E2-9FD0BDE1D786.mov",
 };

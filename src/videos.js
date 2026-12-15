@@ -11,7 +11,7 @@
 //   Vimeo    — vimeo.com/ID or player.vimeo.com/video/ID
 //   Drive    — drive.google.com/file/d/ID/view or open?id=ID
 //   File     — any .mp4, .webm, or .mov URL, including a path such as videos/my-cut.mp4
-// Weeks 4 through 13 are self-hosted .mov files.
+// Weeks 4 through 14 are self-hosted .mov files.
 // Do not ship videos/week-04.mp4.
 //
 // A file named videos/week-09.mp4 (week-01 … week-14) is a fallback for a week
@@ -93,4 +93,5 @@ window.WEEK_VIDEOS = {
   11: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/D1049748-D60C-4A01-8B67-9455D471AF2F.mov",
   12: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/Week%2012.mov",
   13: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/DC0AA914-7CF0-47E6-A7E2-9FD0BDE1D786.mov",
+  14: "https://pub-672c007bafa4410aa4cca01e646121a9.r2.dev/IMG_4953.MOV",
 };
